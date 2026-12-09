@@ -1,0 +1,12 @@
+# Python Intro homework dependencies
+# Tested with Python 3.12
+#
+# The starter files in this repo use only the Python standard library
+# (csv, json, etc.). The packages below are tools you install for the course.
+# If a later assignment needs another package, add it below, one per line.
+#
+# Install with (virtual environment active, from the top of this repo):
+#   pip install -r requirements.txt
+
+# Testing (Week 8 onward)
+pytest==8.3.4
